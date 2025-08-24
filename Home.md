@@ -1,6 +1,6 @@
 # 🎬 MovieReviews Django - Sistema de Reseñas de Películas
 
-**Documentación del Sistema** | Fecha: 2024
+**Documentación del Sistema** | Fecha: 2025
 
 ---
 
