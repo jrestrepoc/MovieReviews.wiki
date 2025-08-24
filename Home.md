@@ -168,7 +168,7 @@ if settings.DEBUG:
 
 ## ⚙️ Configuración del Sistema
 
-> **⚠️ Importante:** Estas configuraciones son para desarrollo. En producción debes ajustar DEBUG, SECRET_KEY y ALLOWED_HOSTS.
+
 
 ### Settings Principales
 
@@ -492,16 +492,6 @@ class Movie(models.Model):
     )
 ```
 
-### Proceso de Actualización
-
-```bash
-# Después de modificar models.py:
-python manage.py makemigrations
-python manage.py migrate
-
-# Actualizar admin.py para nuevos campos:
-# Agregar campos a list_display, list_filter, etc.
-```
 
 ---
 
@@ -554,28 +544,12 @@ SESSION_COOKIE_SECURE = True
 | 🔍 **Búsqueda Avanzada** | Baja | 2 semanas | 💡 Idea |
 | 📖 **Paginación** | Alta | 1 semana | 📋 Planificado |
 
-### Integraciones Recomendadas
 
-- **TMDB API**: Para datos automáticos de películas
-- **Cloudinary**: Almacenamiento y optimización de imágenes en la nube  
-- **Redis**: Sistema de cache para mejor rendimiento
-- **Celery**: Procesamiento de tareas en segundo plano
-- **Elasticsearch**: Búsqueda avanzada y rápida
-- **Docker**: Containerización para deploy consistente
-
----
 
 ## 🐛 Guía de Resolución de Problemas
 
 ### Problemas Comunes y Soluciones
 
-| Problema | Causa | Solución |
-|---|---|---|
-| **Imágenes no se muestran** | Directorio media no existe | `mkdir -p media/movie/images/` |
-| **Migraciones fallan** | Conflictos en modelos | `python manage.py migrate --fake` |
-| **Error 500 en admin** | Permisos insuficientes | Verificar permisos de archivos |
-| **Static files no cargan** | DEBUG=False sin collectstatic | `python manage.py collectstatic` |
-| **Database locked** | SQLite en uso por otro proceso | Reiniciar servidor desarrollo |
 
 ### Comandos de Diagnóstico
 
@@ -596,23 +570,8 @@ find . -name "__pycache__" -type d -exec rm -rf {} +
 
 ---
 
-## 📞 Recursos y Soporte
 
-### Documentación Útil
 
-- **Django Official**: https://docs.djangoproject.com/
-- **Django Tutorial**: https://docs.djangoproject.com/en/stable/intro/tutorial01/
-- **Python.org**: https://www.python.org/
-- **Pillow Docs**: https://pillow.readthedocs.io/
-
-### Comunidad y Ayuda
-
-- **Stack Overflow**: [django] tag
-- **Django Discord**: Comunidad oficial
-- **Reddit**: r/django
-- **GitHub Issues**: Para reportar bugs del proyecto
-
----
 
 **📚 Documentación del Proyecto MovieReviews Django**  
 **Versión:** 1.0 | **Tecnologías:** Django 5.2.1, Python 3.8+
