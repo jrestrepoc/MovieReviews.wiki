@@ -19,7 +19,7 @@
 | 📸 **Sistema de Imágenes** | Upload y visualización de posters optimizada | ✅ Completo |
 | ⚙️ **Panel Administrativo** | Panel Django admin personalizable | ✅ Completo |
 | 💾 **Base de Datos SQLite** | Almacenamiento local eficiente | ✅ Completo |
-| 🚀 **API Ready** | Estructura preparada para APIs REST | 🚧 Pendiente |
+
 
 ---
 
