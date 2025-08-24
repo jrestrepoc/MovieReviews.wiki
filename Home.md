@@ -1,144 +1,33 @@
----
-title: "🎬 MovieReviews Django - Sistema de Reseñas de Películas"
-author: "Documentación del Sistema"
-date: "`r Sys.Date()`"
-output: 
-  html_document:
-    toc: true
-    toc_depth: 3
-    toc_float: 
-      collapsed: false
-      smooth_scroll: true
-    theme: cosmo
-    highlight: kate
-    code_folding: hide
-    df_print: paged
-    css: |
-      body { 
-        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        line-height: 1.6;
-      }
-      .main-container {
-        max-width: 1200px;
-        margin-left: auto;
-        margin-right: auto;
-      }
-      h1, h2, h3 { 
-        color: #2c3e50;
-        border-bottom: 2px solid #3498db;
-        padding-bottom: 10px;
-      }
-      .alert {
-        padding: 15px;
-        margin-bottom: 20px;
-        border: 1px solid transparent;
-        border-radius: 4px;
-      }
-      .alert-info {
-        color: #31708f;
-        background-color: #d9edf7;
-        border-color: #bce8f1;
-      }
-      .alert-warning {
-        color: #8a6d3b;
-        background-color: #fcf8e3;
-        border-color: #faebcc;
-      }
-      .alert-success {
-        color: #3c763d;
-        background-color: #dff0d8;
-        border-color: #d6e9c6;
-      }
-      .badge {
-        display: inline-block;
-        padding: 3px 7px;
-        font-size: 75%;
-        font-weight: bold;
-        color: white;
-        background-color: #337ab7;
-        border-radius: 10px;
-        margin-right: 5px;
-      }
-      pre {
-        background-color: #f8f9fa;
-        border: 1px solid #e9ecef;
-        border-radius: 6px;
-        padding: 15px;
-        overflow-x: auto;
-      }
-      .section-header {
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-        color: white;
-        padding: 20px;
-        border-radius: 10px;
-        margin: 20px 0;
-        text-align: center;
-        font-size: 24px;
-        font-weight: bold;
-      }
+# 🎬 MovieReviews Django - Sistema de Reseñas de Películas
+
+**Documentación del Sistema** | Fecha: 2024
+
 ---
 
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(
-  echo = TRUE, 
-  warning = FALSE, 
-  message = FALSE,
-  fig.align = 'center',
-  fig.width = 10,
-  fig.height = 6
-)
+## 📋 Descripción General del Sistema
 
-# Cargar librerías necesarias
-library(knitr)
-library(DT)
-library(plotly)
-library(dplyr)
+> **🎯 Objetivo:** MovieReviews es una aplicación web desarrollada en Django para gestionar y visualizar información sobre películas. El sistema permite buscar, listar y administrar películas con sus respectivos detalles e imágenes de manera eficiente y escalable.
 
-# Configurar opciones de visualización
-options(knitr.table.format = "html")
-```
-
-<div class="section-header">
-📋 Descripción General del Sistema
-</div>
-
-<div class="alert alert-info">
-<strong>🎯 Objetivo:</strong> MovieReviews es una aplicación web desarrollada en Django para gestionar y visualizar información sobre películas. El sistema permite buscar, listar y administrar películas con sus respectivos detalles e imágenes de manera eficiente y escalable.
-</div>
+---
 
 ## 🌟 Características Principales
 
-```{r features-table, echo=FALSE}
-features_data <- data.frame(
-  Característica = c(
-    "🎬 Gestión de Películas",
-    "🔍 Búsqueda Integrada", 
-    "📸 Sistema de Imágenes",
-    "⚙️ Panel Administrativo",
-    "💾 Base de Datos SQLite",
-    "🚀 API Ready"
-  ),
-  Descripción = c(
-    "CRUD completo con validaciones",
-    "Búsqueda en tiempo real insensible a mayúsculas",
-    "Upload y visualización de posters optimizada",
-    "Panel Django admin personalizable",
-    "Almacenamiento local eficiente",
-    "Estructura preparada para APIs REST"
-  ),
-  Estado = c("✅ Completo", "✅ Completo", "✅ Completo", "✅ Completo", "✅ Completo", "🚧 Pendiente")
-)
+| Característica | Descripción | Estado |
+|---|---|---|
+| 🎬 **Gestión de Películas** | CRUD completo con validaciones | ✅ Completo |
+| 🔍 **Búsqueda Integrada** | Búsqueda en tiempo real insensible a mayúsculas | ✅ Completo |
+| 📸 **Sistema de Imágenes** | Upload y visualización de posters optimizada | ✅ Completo |
+| ⚙️ **Panel Administrativo** | Panel Django admin personalizable | ✅ Completo |
+| 💾 **Base de Datos SQLite** | Almacenamiento local eficiente | ✅ Completo |
+| 🚀 **API Ready** | Estructura preparada para APIs REST | 🚧 Pendiente |
 
-kable(features_data, format = "html", table.attr = 'class="table table-striped table-hover"')
-```
+---
 
 ## 🏗️ Arquitectura del Proyecto
 
-<div class="alert alert-success">
-<strong>💡 Estructura Modular:</strong> El proyecto sigue las mejores prácticas de Django con separación clara de responsabilidades.
-</div>
+> **💡 Estructura Modular:** El proyecto sigue las mejores prácticas de Django con separación clara de responsabilidades.
 
-```bash
+```
 moviereviews/
 ├── 📁 manage.py                 # Punto de entrada Django
 ├── 📁 moviereviews/             # Configuración principal
@@ -162,6 +51,8 @@ moviereviews/
 ├── 🗄️ db.sqlite3               # Base de datos
 └── .gitignore
 ```
+
+---
 
 ## 🗄️ Modelo de Datos
 
@@ -201,19 +92,16 @@ class Movie(models.Model):
         return self.title
 ```
 
-```{r model-diagram, echo=FALSE}
-# Crear un diagrama simple del modelo
-model_info <- data.frame(
-  Campo = c("id", "title", "description", "image"),
-  Tipo = c("BigAutoField", "CharField(100)", "TextField", "ImageField"),
-  Restricciones = c("PK, Auto", "NOT NULL", "Opcional", "Upload to media/"),
-  Descripción = c("Identificador único", "Título película", "Sinopsis completa", "Archivo de imagen")
-)
+### Estructura del Modelo Movie
 
-datatable(model_info, 
-          options = list(pageLength = 10, dom = 't'),
-          caption = "Estructura del Modelo Movie")
-```
+| Campo | Tipo | Restricciones | Descripción |
+|---|---|---|---|
+| `id` | BigAutoField | PK, Auto | Identificador único |
+| `title` | CharField(100) | NOT NULL | Título película |
+| `description` | TextField | Opcional | Sinopsis completa |
+| `image` | ImageField | Upload to media/ | Archivo de imagen |
+
+---
 
 ## 🎮 Sistema de Vistas
 
@@ -276,11 +164,11 @@ if settings.DEBUG:
     )
 ```
 
+---
+
 ## ⚙️ Configuración del Sistema
 
-<div class="alert alert-warning">
-<strong>⚠️ Importante:</strong> Estas configuraciones son para desarrollo. En producción debes ajustar DEBUG, SECRET_KEY y ALLOWED_HOSTS.
-</div>
+> **⚠️ Importante:** Estas configuraciones son para desarrollo. En producción debes ajustar DEBUG, SECRET_KEY y ALLOWED_HOSTS.
 
 ### Settings Principales
 
@@ -307,17 +195,6 @@ INSTALLED_APPS = [
     'movie',  # 👈 Nuestra aplicación principal
 ]
 
-# Middleware
-MIDDLEWARE = [
-    'django.middleware.security.SecurityMiddleware',
-    'django.contrib.sessions.middleware.SessionMiddleware',
-    'django.middleware.common.CommonMiddleware',
-    'django.middleware.csrf.CsrfViewMiddleware',
-    'django.contrib.auth.middleware.AuthenticationMiddleware',
-    'django.contrib.messages.middleware.MessageMiddleware',
-    'django.middleware.clickjacking.XFrameOptionsMiddleware',
-]
-
 # Configuración de base de datos SQLite
 DATABASES = {
     'default': {
@@ -333,18 +210,14 @@ DATABASES = {
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 MEDIA_URL = '/media/'
 
-# Configuración de archivos estáticos
-STATIC_URL = '/static/'
-STATICFILES_DIRS = [
-    BASE_DIR / "static",
-]
-
 # Configuración regional
 LANGUAGE_CODE = 'es-es'
 TIME_ZONE = 'America/Bogota'
 USE_I18N = True
 USE_TZ = True
 ```
+
+---
 
 ## 🖥️ Panel de Administración
 
@@ -381,19 +254,18 @@ admin.site.site_title = "MovieReviews"
 admin.site.index_title = "Panel de Administración"
 ```
 
+---
+
 ## 🚀 Guía de Instalación
 
 ### 1. Requisitos Previos
 
-```{r requirements, echo=FALSE}
-requirements_data <- data.frame(
-  Componente = c("Python", "Django", "Pillow", "Sistema Operativo"),
-  Versión = c("3.8+", "5.2.1+", "Latest", "Windows/macOS/Linux"),
-  Propósito = c("Lenguaje base", "Framework web", "Procesamiento imágenes", "Compatibilidad")
-)
-
-kable(requirements_data, format = "html", table.attr = 'class="table table-info"')
-```
+| Componente | Versión | Propósito |
+|---|---|---|
+| **Python** | 3.8+ | Lenguaje base |
+| **Django** | 5.2.1+ | Framework web |
+| **Pillow** | Latest | Procesamiento imágenes |
+| **Sistema Operativo** | Windows/macOS/Linux | Compatibilidad |
 
 ### 2. Instalación Paso a Paso
 
@@ -444,48 +316,24 @@ python manage.py runserver
 
 ### 3. Verificación de la Instalación
 
-<div class="alert alert-success">
-<strong>✅ Verificación exitosa si:</strong>
-<ul>
-<li>El servidor se ejecuta en http://127.0.0.1:8000/</li>
-<li>Puedes acceder al admin en http://127.0.0.1:8000/admin/</li>
-<li>No hay errores en la consola</li>
-<li>Los directorios media/ están creados</li>
-</ul>
-</div>
+**✅ Verificación exitosa si:**
+- El servidor se ejecuta en http://127.0.0.1:8000/
+- Puedes acceder al admin en http://127.0.0.1:8000/admin/
+- No hay errores en la consola
+- Los directorios media/ están creados
+
+---
 
 ## 🔍 Sistema de Búsqueda
 
-### Funcionalidad de Búsqueda
+### Ejemplos de Búsqueda
 
-La búsqueda implementada incluye las siguientes características:
-
-```{r search-examples, echo=FALSE}
-search_examples <- data.frame(
-  URL = c(
-    "/",
-    "/?searchMovie=avatar",
-    "/?searchMovie=STAR",
-    "/?searchMovie=the"
-  ),
-  Descripción = c(
-    "Muestra todas las películas",
-    "Busca películas con 'avatar' en el título",
-    "Búsqueda insensible a mayúsculas",
-    "Encuentra títulos que contengan 'the'"
-  ),
-  Resultado = c(
-    "Lista completa",
-    "Filtro aplicado",
-    "Filtro aplicado",
-    "Filtro aplicado"
-  )
-)
-
-datatable(search_examples, 
-          options = list(pageLength = 5, dom = 't'),
-          caption = "Ejemplos de Búsqueda")
-```
+| URL | Descripción | Resultado |
+|---|---|---|
+| `/` | Muestra todas las películas | Lista completa |
+| `/?searchMovie=avatar` | Busca películas con 'avatar' en el título | Filtro aplicado |
+| `/?searchMovie=STAR` | Búsqueda insensible a mayúsculas | Filtro aplicado |
+| `/?searchMovie=the` | Encuentra títulos que contengan 'the' | Filtro aplicado |
 
 ### Algoritmo de Búsqueda
 
@@ -510,21 +358,16 @@ def search_movies(search_term=None):
     ).distinct().order_by('title')
 ```
 
+---
+
 ## 📊 Migraciones de Base de Datos
 
 ### Historial de Migraciones
 
-```{r migrations-timeline, echo=FALSE}
-migrations_data <- data.frame(
-  Migración = c("0001_initial", "0002_movie_image"),
-  Fecha = c("Inicial", "V1.1"),
-  Cambios = c("Creación modelo Movie básico", "Adición campo image"),
-  Archivos = c("Tabla movies", "Campo image + directorio media"),
-  Estado = c("✅ Aplicada", "✅ Aplicada")
-)
-
-kable(migrations_data, format = "html", table.attr = 'class="table table-striped"')
-```
+| Migración | Fecha | Cambios | Estado |
+|---|---|---|---|
+| `0001_initial` | Inicial | Creación modelo Movie básico | ✅ Aplicada |
+| `0002_movie_image` | V1.1 | Adición campo image | ✅ Aplicada |
 
 ### Migración 0001 - Inicial
 
@@ -549,10 +392,6 @@ class Migration(migrations.Migration):
                 ('title', models.CharField(max_length=100)),
                 ('description', models.TextField()),
             ],
-            options={
-                'verbose_name': 'Película',
-                'verbose_name_plural': 'Películas',
-            },
         ),
     ]
 ```
@@ -574,12 +413,13 @@ class Migration(migrations.Migration):
             name='image',
             field=models.ImageField(
                 default='',
-                upload_to='movie/images/',
-                verbose_name='Imagen'
+                upload_to='movie/images/'
             ),
         ),
     ]
 ```
+
+---
 
 ## 🛠️ Comandos Útiles para Desarrollo
 
@@ -590,7 +430,6 @@ class Migration(migrations.Migration):
 python manage.py makemigrations          # Crear nuevas migraciones
 python manage.py migrate                 # Aplicar migraciones pendientes
 python manage.py showmigrations          # Ver estado de migraciones
-python manage.py migrate --fake-initial  # Marcar migración como aplicada
 
 # 👨‍💼 Gestión de Usuarios
 python manage.py createsuperuser         # Crear administrador
@@ -605,7 +444,6 @@ python manage.py loaddata backup.json   # Restaurar datos
 python manage.py test                    # Ejecutar tests
 python manage.py shell                  # Shell interactivo Django
 python manage.py runserver              # Servidor desarrollo
-python manage.py runserver 8080         # Servidor en puerto específico
 
 # 📁 Archivos Estáticos
 python manage.py collectstatic          # Recopilar archivos estáticos
@@ -615,6 +453,8 @@ python manage.py findstatic archivo.css # Buscar archivo estático
 python manage.py check                  # Verificar configuración
 python manage.py diffsettings           # Ver configuraciones modificadas
 ```
+
+---
 
 ## 🎨 Personalización y Extensión
 
@@ -663,18 +503,17 @@ python manage.py migrate
 # Agregar campos a list_display, list_filter, etc.
 ```
 
+---
+
 ## 🔒 Configuración de Seguridad
 
-<div class="alert alert-warning">
-<strong>⚠️ Configuración de Producción:</strong> Las siguientes configuraciones son CRÍTICAS para un entorno productivo.
-</div>
+> **⚠️ Configuración de Producción:** Las siguientes configuraciones son CRÍTICAS para un entorno productivo.
 
 ### Settings de Producción
 
 ```python
 # settings/production.py
 import os
-from .base import *
 
 # Seguridad
 DEBUG = False
@@ -693,62 +532,27 @@ DATABASES = {
     }
 }
 
-# Archivos estáticos y media
-STATIC_ROOT = '/var/www/moviereviews/static/'
-MEDIA_ROOT = '/var/www/moviereviews/media/'
-
 # Seguridad HTTPS
 SECURE_SSL_REDIRECT = True
 SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
 CSRF_COOKIE_SECURE = True
 SESSION_COOKIE_SECURE = True
-
-# Logging
-LOGGING = {
-    'version': 1,
-    'disable_existing_loggers': False,
-    'handlers': {
-        'file': {
-            'level': 'INFO',
-            'class': 'logging.FileHandler',
-            'filename': '/var/log/moviereviews/django.log',
-        },
-    },
-    'loggers': {
-        'django': {
-            'handlers': ['file'],
-            'level': 'INFO',
-            'propagate': True,
-        },
-    },
-}
 ```
+
+---
 
 ## 📈 Roadmap y Mejoras Futuras
 
 ### Mejoras Planificadas
 
-```{r roadmap, echo=FALSE}
-roadmap_data <- data.frame(
-  Funcionalidad = c(
-    "🔐 Sistema de Usuarios",
-    "⭐ Sistema de Reseñas", 
-    "🎭 Categorías/Géneros",
-    "🌐 API REST",
-    "🔍 Búsqueda Avanzada",
-    "📖 Paginación",
-    "📱 App Mobile",
-    "☁️ Deploy Cloud"
-  ),
-  Prioridad = c("Alta", "Alta", "Media", "Media", "Baja", "Alta", "Baja", "Media"),
-  Estimación = c("2 semanas", "3 semanas", "1 semana", "4 semanas", "2 semanas", "1 semana", "8 semanas", "1 semana"),
-  Estado = c("🚧 En progreso", "📋 Planificado", "📋 Planificado", "💡 Idea", "💡 Idea", "📋 Planificado", "💡 Idea", "📋 Planificado")
-)
-
-datatable(roadmap_data, 
-          options = list(pageLength = 10),
-          caption = "Roadmap de Desarrollo")
-```
+| Funcionalidad | Prioridad | Estimación | Estado |
+|---|---|---|---|
+| 🔐 **Sistema de Usuarios** | Alta | 2 semanas | 🚧 En progreso |
+| ⭐ **Sistema de Reseñas** | Alta | 3 semanas | 📋 Planificado |
+| 🎭 **Categorías/Géneros** | Media | 1 semana | 📋 Planificado |
+| 🌐 **API REST** | Media | 4 semanas | 💡 Idea |
+| 🔍 **Búsqueda Avanzada** | Baja | 2 semanas | 💡 Idea |
+| 📖 **Paginación** | Alta | 1 semana | 📋 Planificado |
 
 ### Integraciones Recomendadas
 
@@ -759,37 +563,19 @@ datatable(roadmap_data,
 - **Elasticsearch**: Búsqueda avanzada y rápida
 - **Docker**: Containerización para deploy consistente
 
+---
+
 ## 🐛 Guía de Resolución de Problemas
 
 ### Problemas Comunes y Soluciones
 
-```{r troubleshooting, echo=FALSE}
-issues_data <- data.frame(
-  Problema = c(
-    "Imágenes no se muestran",
-    "Migraciones fallan",
-    "Error 500 en admin",
-    "Static files no cargan",
-    "Database locked"
-  ),
-  Causa = c(
-    "Directorio media no existe",
-    "Conflictos en modelos",
-    "Permisos insuficientes",
-    "DEBUG=False sin collectstatic",
-    "SQLite en uso por otro proceso"
-  ),
-  Solución = c(
-    "mkdir -p media/movie/images/",
-    "python manage.py migrate --fake",
-    "Verificar permisos de archivos",
-    "python manage.py collectstatic",
-    "Reiniciar servidor desarrollo"
-  )
-)
-
-kable(issues_data, format = "html", table.attr = 'class="table table-warning"')
-```
+| Problema | Causa | Solución |
+|---|---|---|
+| **Imágenes no se muestran** | Directorio media no existe | `mkdir -p media/movie/images/` |
+| **Migraciones fallan** | Conflictos en modelos | `python manage.py migrate --fake` |
+| **Error 500 en admin** | Permisos insuficientes | Verificar permisos de archivos |
+| **Static files no cargan** | DEBUG=False sin collectstatic | `python manage.py collectstatic` |
+| **Database locked** | SQLite en uso por otro proceso | Reiniciar servidor desarrollo |
 
 ### Comandos de Diagnóstico
 
@@ -806,11 +592,9 @@ python manage.py showmigrations
 # Limpiar cache de Python
 find . -name "*.pyc" -delete
 find . -name "__pycache__" -type d -exec rm -rf {} +
-
-# Verificar dependencias
-pip list
-pip check
 ```
+
+---
 
 ## 📞 Recursos y Soporte
 
@@ -830,8 +614,5 @@ pip check
 
 ---
 
-<div class="alert alert-info" style="text-align: center; margin-top: 40px;">
-<strong>📚 Documentación generada automáticamente</strong><br>
-Versión: 1.0 | Última actualización: `r Sys.Date()` | 
-<span class="badge">Django 5.2.1</span> <span class="badge">Python 3.8+</span>
-</div>a una página de inicio con un formulario de búsqueda y una lista de resultados dinámicos.
+**📚 Documentación del Proyecto MovieReviews Django**  
+**Versión:** 1.0 | **Tecnologías:** Django 5.2.1, Python 3.8+
