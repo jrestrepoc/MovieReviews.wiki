@@ -5,7 +5,7 @@
 <p><strong>📋 Descripción detallada:</strong>
 Esta captura muestra la página principal de la aplicación con al menos 10 películas cargadas desde el dataset <code>movies_initial.csv</code>. Todas las películas se presentan en Cards de Bootstrap mostrando todos los atributos incluyendo género y año. Se puede observar el navbar con imagen estática.</p>
 <h3>🖼️ Capturas de Pantalla</h3>
-&lt;img width="1915" height="1015" alt="image" src="https://github.com/user-attachments/assets/99b18786-e0be-465d-9783-9b906af51567" /&gt;
+<img width="1915" height="1015" alt="image" src="https://github.com/user-attachments/assets/99b18786-e0be-465d-9783-9b906af51567" />
 &lt;img width="1153" height="938" alt="image" src="https://github.com/user-attachments/assets/57f0dd91-19ab-4350-a3db-a3e124442453" /&gt;
 &lt;img width="1342" height="934" alt="image" src="https://github.com/user-attachments/assets/c73d5b75-083b-4aa6-8818-d6cd78c73310" /&gt;
 <p><strong>✅ Características mostradas:</strong></p>
