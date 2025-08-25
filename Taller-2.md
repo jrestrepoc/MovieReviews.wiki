@@ -1,85 +1,137 @@
-Documentación del Proyecto - Capturas de Pantalla
-1. Vista Principal con Películas en Cards de Bootstrap
-Esta captura muestra la página principal de la aplicación con al menos 10 películas cargadas desde el dataset movies_initial.csv. Todas las películas se presentan en Cards de Bootstrap mostrando todos los atributos incluyendo género y año. Se puede observar el navbar con imagen estática.
+<html>
+<body>
+<!--StartFragment--><h1 class="text-2xl font-bold mt-1 text-text-100">📽️ Documentación del Proyecto - Capturas de Pantalla</h1>
+<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">🏠 1. Vista Principal con Películas en Cards de Bootstrap</h2>
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;📋 Descripción detallada&lt;/strong&gt;&lt;/summary&gt;
+<p class="whitespace-normal break-words">Esta captura muestra la página principal de la aplicación con al menos 10 películas cargadas desde el dataset <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">movies_initial.csv</code>. Todas las películas se presentan en Cards de Bootstrap mostrando todos los atributos incluyendo género y año. Se puede observar el navbar con imagen estática.</p>
+&lt;/details&gt;
+<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">🖼️ Capturas de Pantalla</h3>
+&lt;img width="1915" height="1015" alt="Vista Principal - Página completa" src="https://github.com/user-attachments/assets/99b18786-e0be-465d-9783-9b906af51567" /&gt;
+&lt;img width="1153" height="938" alt="Vista Principal - Cards de películas" src="https://github.com/user-attachments/assets/57f0dd91-19ab-4350-a3db-a3e124442453" /&gt;
+&lt;img width="1342" height="934" alt="Vista Principal - Detalle del navbar" src="https://github.com/user-attachments/assets/c73d5b75-083b-4aa6-8818-d6cd78c73310" /&gt;
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;✅ Características mostradas&lt;/strong&gt;&lt;/summary&gt;
+<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
+<li class="whitespace-normal break-words"><strong>🎬 Cards de Bootstrap</strong> para cada película</li>
+<li class="whitespace-normal break-words"><strong>📊 Todos los atributos visibles</strong> (título, género, año, etc.)</li>
+<li class="whitespace-normal break-words"><strong>🖼️ Navbar con imagen estática</strong></li>
+<li class="whitespace-normal break-words"><strong>📱 Layout responsivo</strong></li>
+</ul>
+&lt;/details&gt;
+<hr class="border-border-300 my-2">
+<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">📱 2. Vista Responsiva en Ventana Pequeña</h2>
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;📋 Descripción detallada&lt;/strong&gt;&lt;/summary&gt;
+<p class="whitespace-normal break-words">Esta captura demuestra cómo la lista de películas se adapta automáticamente a ventanas de tamaño pequeño, manteniendo la funcionalidad y el diseño responsivo. El navbar se mantiene visible con la imagen estática.</p>
+&lt;/details&gt;
+<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">🖼️ Capturas de Pantalla</h3>
+&lt;img width="1919" height="899" alt="Vista Responsiva - Ventana pequeña" src="https://github.com/user-attachments/assets/5c58e673-1477-4ca1-a6b0-8695ab1115e2" /&gt;
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;✅ Características mostradas&lt;/strong&gt;&lt;/summary&gt;
+<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
+<li class="whitespace-normal break-words"><strong>🔄 Adaptación responsiva</strong> del layout</li>
+<li class="whitespace-normal break-words"><strong>📋 Cards reorganizadas</strong> para pantallas pequeñas</li>
+<li class="whitespace-normal break-words"><strong>📱 Navbar funcional</strong> en dispositivos móviles</li>
+<li class="whitespace-normal break-words"><strong>🎯 Mantenimiento de la usabilidad</strong></li>
+</ul>
+&lt;/details&gt;
+<hr class="border-border-300 my-2">
+<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">📰 3. Sección de Noticias (News)</h2>
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;📋 Descripción detallada&lt;/strong&gt;&lt;/summary&gt;
+<p class="whitespace-normal break-words">En esta sección se muestran las novedades utilizando Horizontal Cards de Bootstrap, proporcionando una presentación atractiva y fácil de navegar para el contenido de noticias.</p>
+&lt;/details&gt;
+<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">🖼️ Capturas de Pantalla</h3>
+&lt;img width="1910" height="938" alt="Sección de Noticias - Horizontal Cards" src="https://github.com/user-attachments/assets/b3d6d2c6-9054-4ec0-93c1-cfad02a63768" /&gt;
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;✅ Características mostradas&lt;/strong&gt;&lt;/summary&gt;
+<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
+<li class="whitespace-normal break-words"><strong>📊 Horizontal Cards de Bootstrap</strong></li>
+<li class="whitespace-normal break-words"><strong>🎨 Diseño limpio y organizado</strong></li>
+<li class="whitespace-normal break-words"><strong>📝 Contenido de noticias bien estructurado</strong></li>
+<li class="whitespace-normal break-words"><strong>🔗 Integración con el diseño general</strong></li>
+</ul>
+&lt;/details&gt;
+<hr class="border-border-300 my-2">
+<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">📊 4. Gráfica de Películas por Año</h2>
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;📋 Descripción detallada&lt;/strong&gt;&lt;/summary&gt;
+<p class="whitespace-normal break-words">Esta visualización presenta la distribución de películas a lo largo de los años, permitiendo identificar tendencias temporales en el dataset de películas.</p>
+&lt;/details&gt;
+<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">🖼️ Capturas de Pantalla</h3>
+&lt;img width="582" height="467" alt="Gráfica de Películas por Año" src="https://github.com/user-attachments/assets/af1bea3d-4b48-42ac-89c1-0c895761de23" /&gt;
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;✅ Características de la gráfica&lt;/strong&gt;&lt;/summary&gt;
+<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
+<li class="whitespace-normal break-words"><strong>📈 Distribución temporal</strong> de películas</li>
+<li class="whitespace-normal break-words"><strong>👁️ Visualización clara</strong> de tendencias</li>
+<li class="whitespace-normal break-words"><strong>🖱️ Interfaz interactiva</strong></li>
+<li class="whitespace-normal break-words"><strong>💾 Datos del dataset</strong> <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">movies_initial.csv</code></li>
+</ul>
+&lt;/details&gt;
+<hr class="border-border-300 my-2">
+<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">🎭 5. Gráfica de Películas por Género</h2>
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;📋 Descripción detallada&lt;/strong&gt;&lt;/summary&gt;
+<p class="whitespace-normal break-words">Esta gráfica muestra la distribución de películas por género, proporcionando una vista general de la diversidad de géneros disponibles en el dataset.</p>
+&lt;/details&gt;
+<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">🖼️ Capturas de Pantalla</h3>
+&lt;img width="643" height="484" alt="Gráfica de Películas por Género - Detalle" src="https://github.com/user-attachments/assets/512963f6-1d04-4fc1-bd84-45dd3adb4ab8" /&gt;
+&lt;img width="1884" height="912" alt="Gráfica de Películas por Género - Vista completa" src="https://github.com/user-attachments/assets/d0bd67a3-f8cd-408d-a83e-14fe5b0327a9" /&gt;
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;✅ Características de la gráfica&lt;/strong&gt;&lt;/summary&gt;
+<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
+<li class="whitespace-normal break-words"><strong>🎬 Distribución por categorías</strong> de género</li>
+<li class="whitespace-normal break-words"><strong>🌈 Visualización de la diversidad</strong> del catálogo</li>
+<li class="whitespace-normal break-words"><strong>📊 Datos procesados</strong> del dataset</li>
+<li class="whitespace-normal break-words"><strong>🎯 Interfaz clara</strong> y comprensible</li>
+</ul>
+&lt;/details&gt;
+<hr class="border-border-300 my-2">
+<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">🛠️ Tecnologías Utilizadas</h2>
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;🔧 Ver todas las tecnologías&lt;/strong&gt;&lt;/summary&gt;
+<pre class="font-ui border-border-100/50 overflow-x-scroll w-full rounded border-[0.5px] shadow-[0_2px_12px_hsl(var(--always-black)/5%)]">
+Tecnología | Uso | Estado
+-- | -- | --
+🅱️ Bootstrap | Diseño responsivo y componentes UI | ✅ Implementado
+🎴 Cards de Bootstrap | Presentación de películas | ✅ Implementado
+📋 Horizontal Cards | Sección de noticias | ✅ Implementado
+📊 Gráficas interactivas | Visualización de datos | ✅ Implementado
+📱 CSS responsivo | Adaptación a diferentes pantallas | ✅ Implementado
 
-<img width="1915" height="1015" alt="image" src="https://github.com/user-attachments/assets/99b18786-e0be-465d-9783-9b906af51567" />
-
-<img width="1153" height="938" alt="image" src="https://github.com/user-attachments/assets/57f0dd91-19ab-4350-a3db-a3e124442453" />
-
-
-<img width="1342" height="934" alt="image" src="https://github.com/user-attachments/assets/c73d5b75-083b-4aa6-8818-d6cd78c73310" />
-
-Características mostradas:
-
-Cards de Bootstrap para cada película
-Todos los atributos visibles (título, género, año, etc.)
-Navbar con imagen estática
-Layout responsivo
-
-
-2. Vista Responsiva en Ventana Pequeña
-Esta captura demuestra cómo la lista de películas se adapta automáticamente a ventanas de tamaño pequeño, manteniendo la funcionalidad y el diseño responsivo. El navbar se mantiene visible con la imagen estática.
-<img width="1919" height="899" alt="image" src="https://github.com/user-attachments/assets/5c58e673-1477-4ca1-a6b0-8695ab1115e2" />
-
-Características mostradas:
-
-Adaptación responsiva del layout
-Cards reorganizadas para pantallas pequeñas
-Navbar funcional en dispositivos móviles
-Mantenimiento de la usabilidad
-
-
-3. Sección de Noticias (News)
-En esta sección se muestran las novedades utilizando Horizontal Cards de Bootstrap, proporcionando una presentación atractiva y fácil de navegar para el contenido de noticias.
-<img width="1910" height="938" alt="image" src="https://github.com/user-attachments/assets/b3d6d2c6-9054-4ec0-93c1-cfad02a63768" />
-Características mostradas:
-
-Horizontal Cards de Bootstrap
-Diseño limpio y organizado
-Contenido de noticias bien estructurado
-Integración con el diseño general
-
-
-4. Gráfica de Películas por Año
-Esta visualización presenta la distribución de películas a lo largo de los años, permitiendo identificar tendencias temporales en el dataset de películas.
-<img width="582" height="467" alt="image" src="https://github.com/user-attachments/assets/af1bea3d-4b48-42ac-89c1-0c895761de23" />
-
-Características de la gráfica:
-
-Distribución temporal de películas
-Visualización clara de tendencias
-Interfaz interactiva
-Datos del dataset movies_initial.csv
-
-
-5. Gráfica de Películas por Género
-Esta gráfica muestra la distribución de películas por género, proporcionando una vista general de la diversidad de géneros disponibles en el dataset.
-<img width="643" height="484" alt="image" src="https://github.com/user-attachments/assets/512963f6-1d04-4fc1-bd84-45dd3adb4ab8" />
-<img width="1884" height="912" alt="image" src="https://github.com/user-attachments/assets/d0bd67a3-f8cd-408d-a83e-14fe5b0327a9" />
-
-Características de la gráfica:
-
-Distribución por categorías de género
-Visualización de la diversidad del catálogo
-Datos procesados del dataset
-Interfaz clara y comprensible
-
-
-Tecnologías Utilizadas
-
-Bootstrap: Para el diseño responsivo y componentes UI
-Cards de Bootstrap: Para la presentación de películas
-Horizontal Cards: Para la sección de noticias
-Gráficas interactivas: Para visualización de datos
-CSS responsivo: Para adaptación a diferentes tamaños de pantalla
-
-
-Instrucciones de Uso
-
-Navegación: Utiliza el navbar para moverte entre las diferentes secciones
-Vista de películas: Las cards muestran toda la información relevante de cada película
-Responsividad: La aplicación se adapta automáticamente al tamaño de tu dispositivo
-Gráficas: Interactúa con las visualizaciones para obtener información detallada
-
+</pre>
+&lt;/details&gt;
+<hr class="border-border-300 my-2">
+<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">📚 Instrucciones de Uso</h2>
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;🎯 Guía paso a paso&lt;/strong&gt;&lt;/summary&gt;
+<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">🧭 Navegación</h3>
+<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
+<li class="whitespace-normal break-words"><strong>Utiliza el navbar</strong> para moverte entre las diferentes secciones</li>
+<li class="whitespace-normal break-words"><strong>Acceso rápido</strong> a Home, News, Statistics, Login y Sign Up</li>
+</ul>
+<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">🎬 Vista de películas</h3>
+<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
+<li class="whitespace-normal break-words"><strong>Las cards muestran</strong> toda la información relevante de cada película</li>
+<li class="whitespace-normal break-words"><strong>Información incluida</strong>: título, género, año, descripción</li>
+</ul>
+<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">📱 Responsividad</h3>
+<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
+<li class="whitespace-normal break-words"><strong>La aplicación se adapta</strong> automáticamente al tamaño de tu dispositivo</li>
+<li class="whitespace-normal break-words"><strong>Funciona en</strong>: desktop, tablet y móvil</li>
+</ul>
+<h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">📈 Gráficas</h3>
+<ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
+<li class="whitespace-normal break-words"><strong>Interactúa con las visualizaciones</strong> para obtener información detallada</li>
+<li class="whitespace-normal break-words"><strong>Dos tipos de análisis</strong>: por año y por género</li>
+</ul>
+&lt;/details&gt;
+<hr class="border-border-300 my-2">
+<blockquote class="border-border-200 border-l-4 pl-4">
+<p class="whitespace-normal break-words"><strong>💡 Nota</strong>: Este proyecto utiliza el dataset <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">movies_initial.csv</code> para cargar la información de las películas y generar las visualizaciones correspondientes.</p></blockquote><!--EndFragment-->
+</body>
+</html>
 
 
