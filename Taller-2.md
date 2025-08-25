@@ -1,15 +1,15 @@
 <html>
 <body>
-<!--StartFragment--><h1 class="text-2xl font-bold mt-1 text-text-100">📽️ Documentación del Proyecto - Capturas de Pantalla</h1>
+<!--StartFragment--><div><div class="grid-cols-1 grid gap-2.5 [&amp;_&gt;_*]:min-w-0 !gap-3.5"><h1 class="text-2xl font-bold mt-1 text-text-100">📽️ Documentación del Proyecto - Capturas de Pantalla</h1>
 <h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5">🏠 1. Vista Principal con Películas en Cards de Bootstrap</h2>
 &lt;details&gt;
 &lt;summary&gt;&lt;strong&gt;📋 Descripción detallada&lt;/strong&gt;&lt;/summary&gt;
 <p class="whitespace-normal break-words">Esta captura muestra la página principal de la aplicación con al menos 10 películas cargadas desde el dataset <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">movies_initial.csv</code>. Todas las películas se presentan en Cards de Bootstrap mostrando todos los atributos incluyendo género y año. Se puede observar el navbar con imagen estática.</p>
 &lt;/details&gt;
 <h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">🖼️ Capturas de Pantalla</h3>
-&lt;img width="1915" height="1015" alt="Vista Principal - Página completa" src="https://github.com/user-attachments/assets/99b18786-e0be-465d-9783-9b906af51567" /&gt;
-&lt;img width="1153" height="938" alt="Vista Principal - Cards de películas" src="https://github.com/user-attachments/assets/57f0dd91-19ab-4350-a3db-a3e124442453" /&gt;
-&lt;img width="1342" height="934" alt="Vista Principal - Detalle del navbar" src="https://github.com/user-attachments/assets/c73d5b75-083b-4aa6-8818-d6cd78c73310" /&gt;
+<p class="whitespace-normal break-words"><button class="bg-bg-300 border-border-300 font-ui text-text-300 inline-block grid h-32 w-40 items-center justify-items-center rounded-xl border p-4">Mostrar imagen</button></p>
+<p class="whitespace-normal break-words"><button class="bg-bg-300 border-border-300 font-ui text-text-300 inline-block grid h-32 w-40 items-center justify-items-center rounded-xl border p-4">Mostrar imagen</button></p>
+<p class="whitespace-normal break-words"><button class="bg-bg-300 border-border-300 font-ui text-text-300 inline-block grid h-32 w-40 items-center justify-items-center rounded-xl border p-4">Mostrar imagen</button></p>
 &lt;details&gt;
 &lt;summary&gt;&lt;strong&gt;✅ Características mostradas&lt;/strong&gt;&lt;/summary&gt;
 <ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
@@ -26,7 +26,7 @@
 <p class="whitespace-normal break-words">Esta captura demuestra cómo la lista de películas se adapta automáticamente a ventanas de tamaño pequeño, manteniendo la funcionalidad y el diseño responsivo. El navbar se mantiene visible con la imagen estática.</p>
 &lt;/details&gt;
 <h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">🖼️ Capturas de Pantalla</h3>
-&lt;img width="1919" height="899" alt="Vista Responsiva - Ventana pequeña" src="https://github.com/user-attachments/assets/5c58e673-1477-4ca1-a6b0-8695ab1115e2" /&gt;
+<p class="whitespace-normal break-words"><button class="bg-bg-300 border-border-300 font-ui text-text-300 inline-block grid h-32 w-40 items-center justify-items-center rounded-xl border p-4">Mostrar imagen</button></p>
 &lt;details&gt;
 &lt;summary&gt;&lt;strong&gt;✅ Características mostradas&lt;/strong&gt;&lt;/summary&gt;
 <ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
@@ -43,7 +43,7 @@
 <p class="whitespace-normal break-words">En esta sección se muestran las novedades utilizando Horizontal Cards de Bootstrap, proporcionando una presentación atractiva y fácil de navegar para el contenido de noticias.</p>
 &lt;/details&gt;
 <h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">🖼️ Capturas de Pantalla</h3>
-&lt;img width="1910" height="938" alt="Sección de Noticias - Horizontal Cards" src="https://github.com/user-attachments/assets/b3d6d2c6-9054-4ec0-93c1-cfad02a63768" /&gt;
+<p class="whitespace-normal break-words"><button class="bg-bg-300 border-border-300 font-ui text-text-300 inline-block grid h-32 w-40 items-center justify-items-center rounded-xl border p-4">Mostrar imagen</button></p>
 &lt;details&gt;
 &lt;summary&gt;&lt;strong&gt;✅ Características mostradas&lt;/strong&gt;&lt;/summary&gt;
 <ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
@@ -60,7 +60,7 @@
 <p class="whitespace-normal break-words">Esta visualización presenta la distribución de películas a lo largo de los años, permitiendo identificar tendencias temporales en el dataset de películas.</p>
 &lt;/details&gt;
 <h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">🖼️ Capturas de Pantalla</h3>
-&lt;img width="582" height="467" alt="Gráfica de Películas por Año" src="https://github.com/user-attachments/assets/af1bea3d-4b48-42ac-89c1-0c895761de23" /&gt;
+<p class="whitespace-normal break-words"><button class="bg-bg-300 border-border-300 font-ui text-text-300 inline-block grid h-32 w-40 items-center justify-items-center rounded-xl border p-4">Mostrar imagen</button></p>
 &lt;details&gt;
 &lt;summary&gt;&lt;strong&gt;✅ Características de la gráfica&lt;/strong&gt;&lt;/summary&gt;
 <ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
@@ -77,8 +77,8 @@
 <p class="whitespace-normal break-words">Esta gráfica muestra la distribución de películas por género, proporcionando una vista general de la diversidad de géneros disponibles en el dataset.</p>
 &lt;/details&gt;
 <h3 class="text-lg font-bold text-text-100 mt-1 -mb-1.5">🖼️ Capturas de Pantalla</h3>
-&lt;img width="643" height="484" alt="Gráfica de Películas por Género - Detalle" src="https://github.com/user-attachments/assets/512963f6-1d04-4fc1-bd84-45dd3adb4ab8" /&gt;
-&lt;img width="1884" height="912" alt="Gráfica de Películas por Género - Vista completa" src="https://github.com/user-attachments/assets/d0bd67a3-f8cd-408d-a83e-14fe5b0327a9" /&gt;
+<p class="whitespace-normal break-words"><button class="bg-bg-300 border-border-300 font-ui text-text-300 inline-block grid h-32 w-40 items-center justify-items-center rounded-xl border p-4">Mostrar imagen</button></p>
+<p class="whitespace-normal break-words"><button class="bg-bg-300 border-border-300 font-ui text-text-300 inline-block grid h-32 w-40 items-center justify-items-center rounded-xl border p-4">Mostrar imagen</button></p>
 &lt;details&gt;
 &lt;summary&gt;&lt;strong&gt;✅ Características de la gráfica&lt;/strong&gt;&lt;/summary&gt;
 <ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7">
@@ -130,8 +130,7 @@ Tecnología | Uso | Estado
 &lt;/details&gt;
 <hr class="border-border-300 my-2">
 <blockquote class="border-border-200 border-l-4 pl-4">
-<p class="whitespace-normal break-words"><strong>💡 Nota</strong>: Este proyecto utiliza el dataset <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">movies_initial.csv</code> para cargar la información de las películas y generar las visualizaciones correspondientes.</p></blockquote><!--EndFragment-->
+<p class="whitespace-normal break-words"><strong>💡 Nota</strong>: Este proyecto utiliza el dataset <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]">movies_initial.csv</code> para cargar la información de las películas y generar las visualizaciones correspondientes.</p>
+</blockquote></div></div><div class="h-8"></div><!--EndFragment-->
 </body>
 </html>
-
-
